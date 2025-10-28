@@ -17,13 +17,13 @@ public class StudentFormController {
 
     @RequestMapping("/studentForm")
     public ResponseEntity<Void> postForm(
-            @RequestParam String nome,
-            @RequestParam String cognome,
-            @RequestParam String corso,
-            @RequestParam String email,
-            @RequestParam String telefono,
-            @RequestParam(required = false) List<String> esame,
-            @RequestParam(required = false) List<String> voto
+            @RequestParam("nome") String nome,
+            @RequestParam("cognome") String cognome,
+            @RequestParam("corso") String corso,
+            @RequestParam("email") String email,
+            @RequestParam("telefono") String telefono,
+            @RequestParam(required = false, name="esame") List<String> esame,
+            @RequestParam(required = false , name = "voto") List<String> voto
     ) {
 
 
